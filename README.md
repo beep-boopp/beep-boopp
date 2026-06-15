@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**beep-boopp/beep-boopp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer looking to build, add value, and learn along the way. 
 
-Here are some ideas to get you started:
+### 🛠️ What I'm Building
+* **[PlaytimeSport](https://playtimesport.in)**: A tournament management platform currently in development, built with Go and PostgreSQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌍 Open Source Contributions
+I actively contribute to the Cloud Native Computing Foundation (CNCF) ecosystem:
+* **[Headlamp](https://github.com/kubernetes-sigs/headlamp/pulls?q=author:beep-boopp)**
+* **[OpenTelemetry](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pulls?q=author:beep-boopp)**
+
+### 💻 Tech Stack
+* **Languages:** Golang, TypeScript, C++
+* **Databases:** PostgreSQL
+
+### 🏆 Competitive Programming
+[![LeetCode](https://img.shields.io/badge/LeetCode_1780-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/stubbedmytoes/)
+[![Codeforces](https://img.shields.io/badge/Codeforces_1208-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/stubbedmytoe)
+
+### 🔗 Connect with me
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beep-boopp)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#) <!-- Replace the # with your actual LinkedIn URL -->
