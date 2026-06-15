@@ -13,10 +13,9 @@ I actively contribute to the Cloud Native Computing Foundation (CNCF) ecosystem:
 ### 💻 Tech Stack
 * **Languages:** Golang, TypeScript, C++
 * **Databases:** PostgreSQL
-
 ### 🏆 Competitive Programming
-[![LeetCode](https://img.shields.io/badge/LeetCode_1780-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/stubbedmytoes/)
-[![Codeforces](https://img.shields.io/badge/Codeforces_1208-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/stubbedmytoe)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/stubbedmytoes/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/stubbedmytoe)
 
 ### 🔗 Connect with me
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beep-boopp)
